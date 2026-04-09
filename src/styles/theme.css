@@ -1,0 +1,500 @@
+@custom-variant dark (&:is(.dark *));
+
+/* ============================================
+   RUSH UI KIT - ENHANCED COLOR SYSTEM
+   Real-world design patterns & accessibility
+   ============================================ */
+
+:root {
+  /* ===== TEAL COLOR SCALE (50-950) ===== */
+  --rush-teal-50: #e6f9f7;
+  --rush-teal-100: #ccf3ef;
+  --rush-teal-200: #99e7df;
+  --rush-teal-300: #66dbcf;
+  --rush-teal-400: #33cfbf;
+  --rush-teal-500: #00b4a6;
+  --rush-teal-600: #009d92;
+  --rush-teal-700: #008178;
+  --rush-teal-800: #00655e;
+  --rush-teal-900: #004842;
+  --rush-teal-950: #002c28;
+
+  /* ===== RED COLOR SCALE ===== */
+  --rush-red-50: #fef2f2;
+  --rush-red-100: #fee2e2;
+  --rush-red-200: #fecaca;
+  --rush-red-300: #fca5a5;
+  --rush-red-400: #f87171;
+  --rush-red-500: #e63946;
+  --rush-red-600: #dc2626;
+  --rush-red-700: #b91c1c;
+  --rush-red-800: #991b1b;
+  --rush-red-900: #7f1d1d;
+
+  /* ===== AMBER COLOR SCALE ===== */
+  --rush-amber-50: #fffbeb;
+  --rush-amber-100: #fef3c7;
+  --rush-amber-200: #fde68a;
+  --rush-amber-300: #fcd34d;
+  --rush-amber-400: #fbbf24;
+  --rush-amber-500: #f59e0b;
+  --rush-amber-600: #d97706;
+  --rush-amber-700: #b45309;
+  --rush-amber-800: #92400e;
+  --rush-amber-900: #78350f;
+
+  /* ===== COMPLEMENTARY COLOR SCALES ===== */
+  /* Purple - Complements teal, adds sophistication */
+  --rush-purple-50: #faf5ff;
+  --rush-purple-100: #f3e8ff;
+  --rush-purple-200: #e9d5ff;
+  --rush-purple-300: #d8b4fe;
+  --rush-purple-400: #c084fc;
+  --rush-purple-500: #a855f7;
+  --rush-purple-600: #9333ea;
+  --rush-purple-700: #7e22ce;
+  --rush-purple-800: #6b21a8;
+  --rush-purple-900: #581c87;
+
+  /* Blue - Analogous to teal, professional */
+  --rush-blue-50: #eff6ff;
+  --rush-blue-100: #dbeafe;
+  --rush-blue-200: #bfdbfe;
+  --rush-blue-300: #93c5fd;
+  --rush-blue-400: #60a5fa;
+  --rush-blue-500: #3b82f6;
+  --rush-blue-600: #2563eb;
+  --rush-blue-700: #1d4ed8;
+  --rush-blue-800: #1e40af;
+  --rush-blue-900: #1e3a8a;
+
+  /* Emerald - Harmonious with teal, natural */
+  --rush-emerald-50: #ecfdf5;
+  --rush-emerald-100: #d1fae5;
+  --rush-emerald-200: #a7f3d0;
+  --rush-emerald-300: #6ee7b7;
+  --rush-emerald-400: #34d399;
+  --rush-emerald-500: #10b981;
+  --rush-emerald-600: #059669;
+  --rush-emerald-700: #047857;
+  --rush-emerald-800: #065f46;
+  --rush-emerald-900: #064e3b;
+
+  /* Coral - Softer alternative to red, warm accent */
+  --rush-coral-50: #fff1f2;
+  --rush-coral-100: #ffe4e6;
+  --rush-coral-200: #fecdd3;
+  --rush-coral-300: #fda4af;
+  --rush-coral-400: #fb7185;
+  --rush-coral-500: #f43f5e;
+  --rush-coral-600: #e11d48;
+  --rush-coral-700: #be123c;
+  --rush-coral-800: #9f1239;
+  --rush-coral-900: #881337;
+
+  /* ===== 2-COLOR TONE COMBINATIONS (Dark Mode) ===== */
+  /* Combination 1: Teal + Purple (Modern & Sophisticated) */
+  --combo-tech-primary: var(--rush-teal-500);
+  --combo-tech-secondary: var(--rush-purple-500);
+
+  /* Combination 2: Teal + Blue (Professional & Trustworthy) */
+  --combo-pro-primary: var(--rush-teal-500);
+  --combo-pro-secondary: var(--rush-blue-500);
+
+  /* Combination 3: Teal + Emerald (Natural & Harmonious) */
+  --combo-eco-primary: var(--rush-teal-500);
+  --combo-eco-secondary: var(--rush-emerald-500);
+
+  /* Combination 4: Teal + Coral (Energetic & Modern) */
+  --combo-energy-primary: var(--rush-teal-500);
+  --combo-energy-secondary: var(--rush-coral-500);
+
+  /* Combination 5: Teal + Amber (Balanced & Warm) */
+  --combo-warm-primary: var(--rush-teal-500);
+  --combo-warm-secondary: var(--rush-amber-500);
+
+  /* Combination 6: Monochromatic Teal (Clean & Minimal) */
+  --combo-mono-primary: var(--rush-teal-600);
+  --combo-mono-secondary: var(--rush-teal-300);
+
+  /* ===== IMPROVED DARK THEME (Softer, Less Strain) ===== */
+  --rush-bg: #0a1419;
+  --rush-bg2: #0f1d24;
+  --rush-bg3: #152a33;
+  --rush-surface: #1a3340;
+  --rush-bg-elevated: #1f3845;
+  --rush-bg-sunken: #05090c;
+
+  /* ===== BORDERS WITH IMPROVED CONTRAST ===== */
+  --rush-border: rgba(0, 180, 166, 0.15);
+  --rush-border-h: rgba(0, 180, 166, 0.35);
+  --rush-border-subtle: rgba(255, 255, 255, 0.08);
+  --rush-border-strong: rgba(0, 180, 166, 0.5);
+
+  /* ===== IMPROVED TEXT HIERARCHY ===== */
+  --rush-text-1: #e8f0f0;
+  --rush-text-2: #b8ccc8;
+  --rush-text-3: #7aada8;
+  --rush-text-4: #4a7a74;
+  --rush-text-inverse: #0a1419;
+
+  /* ===== BRAND COLORS (Primary) ===== */
+  --rush-teal: var(--rush-teal-500);
+  --rush-teal-light: var(--rush-teal-400);
+  --rush-teal-dark: var(--rush-teal-700);
+  --rush-red: var(--rush-red-500);
+  --rush-amber: var(--rush-amber-500);
+  --rush-road: #112028;
+
+  /* ===== INTERACTION STATES ===== */
+  --rush-hover-bg: rgba(0, 180, 166, 0.08);
+  --rush-active-bg: rgba(0, 180, 166, 0.15);
+  --rush-selected-bg: rgba(0, 180, 166, 0.2);
+  --rush-hover-multiply: 1.1;
+  --rush-active-multiply: 0.9;
+
+  /* ===== GLASS/TRANSPARENCY EFFECTS ===== */
+  --rush-glass-bg: rgba(26, 51, 64, 0.75);
+  --rush-glass-border: rgba(0, 180, 166, 0.2);
+  --rush-overlay-light: rgba(10, 20, 25, 0.4);
+  --rush-overlay-heavy: rgba(10, 20, 25, 0.85);
+
+  /* ===== ELEVATION SYSTEM (Shadows) ===== */
+  --rush-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --rush-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --rush-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  --rush-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.7), 0 10px 10px -5px rgba(0, 0, 0, 0.5);
+  --rush-shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.8);
+  --rush-shadow-teal: 0 8px 16px -4px rgba(0, 180, 166, 0.4);
+  --rush-shadow-red: 0 8px 16px -4px rgba(230, 57, 70, 0.4);
+  --rush-shadow-amber: 0 8px 16px -4px rgba(245, 158, 11, 0.4);
+
+  /* ===== FOCUS STATES (Accessibility) ===== */
+  --rush-focus-ring: 0 0 0 3px rgba(0, 180, 166, 0.4);
+  --rush-focus-ring-offset: 2px;
+  --rush-focus-ring-color: rgba(0, 180, 166, 0.6);
+
+  /* ===== MAPPED TO COMPONENT TOKENS ===== */
+  --font-size: 16px;
+  --background: var(--rush-bg);
+  --foreground: var(--rush-text-1);
+  --card: var(--rush-bg3);
+  --card-foreground: var(--rush-text-2);
+  --popover: var(--rush-surface);
+  --popover-foreground: var(--rush-text-1);
+  --primary: var(--rush-teal);
+  --primary-foreground: var(--rush-text-inverse);
+  --secondary: var(--rush-bg3);
+  --secondary-foreground: var(--rush-text-1);
+  --muted: var(--rush-bg2);
+  --muted-foreground: var(--rush-text-3);
+  --accent: var(--rush-teal-dark);
+  --accent-foreground: var(--rush-text-1);
+  --destructive: var(--rush-red);
+  --destructive-foreground: var(--rush-text-1);
+  --border: var(--rush-border);
+  --input: var(--rush-border);
+  --input-background: var(--rush-bg3);
+  --switch-background: var(--rush-bg2);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--rush-teal);
+  --chart-1: var(--rush-teal);
+  --chart-2: var(--rush-red);
+  --chart-3: var(--rush-amber);
+  --chart-4: var(--rush-teal-light);
+  --chart-5: var(--rush-teal-dark);
+  --radius: 0.5rem;
+  --sidebar: var(--rush-bg2);
+  --sidebar-foreground: var(--rush-text-2);
+  --sidebar-primary: var(--rush-teal);
+  --sidebar-primary-foreground: var(--rush-text-inverse);
+  --sidebar-accent: var(--rush-bg3);
+  --sidebar-accent-foreground: var(--rush-text-1);
+  --sidebar-border: var(--rush-border);
+  --sidebar-ring: var(--rush-teal);
+}
+
+/* ===== ENHANCED LIGHT THEME (Warmer, More Inviting) ===== */
+[data-theme="light"] {
+  /* Teal scale adjustments for light mode */
+  --rush-teal-500: #008f85;
+  --rush-teal-400: #00afa3;
+  --rush-teal-600: #007a70;
+
+  /* Red adjustments */
+  --rush-red-500: #c0282e;
+  --rush-red-400: #dc2626;
+
+  /* Warmer backgrounds with teal tint */
+  --rush-bg: #f8fcfb;
+  --rush-bg2: #e8f5f2;
+  --rush-bg3: #daeee9;
+  --rush-surface: #ffffff;
+  --rush-bg-elevated: #ffffff;
+  --rush-bg-sunken: #d0e7e3;
+
+  /* Light mode borders */
+  --rush-border: rgba(0, 130, 120, 0.2);
+  --rush-border-h: rgba(0, 130, 120, 0.4);
+  --rush-border-subtle: rgba(0, 0, 0, 0.06);
+  --rush-border-strong: rgba(0, 130, 120, 0.6);
+
+  /* Warmer text colors with better contrast */
+  --rush-text-1: #0d1f23;
+  --rush-text-2: #1a3b3e;
+  --rush-text-3: #2d5a5c;
+  --rush-text-4: #4a7a74;
+  --rush-text-inverse: #ffffff;
+
+  /* Brand colors */
+  --rush-teal: var(--rush-teal-500);
+  --rush-teal-light: var(--rush-teal-400);
+  --rush-teal-dark: var(--rush-teal-600);
+  --rush-red: var(--rush-red-500);
+  --rush-amber: var(--rush-amber-500);
+  --rush-road: #c4dedc;
+
+  /* Interaction states for light mode */
+  --rush-hover-bg: rgba(0, 143, 133, 0.06);
+  --rush-active-bg: rgba(0, 143, 133, 0.12);
+  --rush-selected-bg: rgba(0, 143, 133, 0.16);
+
+  /* Glass effects for light mode */
+  --rush-glass-bg: rgba(255, 255, 255, 0.8);
+  --rush-glass-border: rgba(0, 143, 133, 0.15);
+  --rush-overlay-light: rgba(248, 252, 251, 0.5);
+  --rush-overlay-heavy: rgba(248, 252, 251, 0.9);
+
+  /* Softer shadows for light mode */
+  --rush-shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --rush-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --rush-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --rush-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.12), 0 10px 10px -5px rgba(0, 0, 0, 0.06);
+  --rush-shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+  --rush-shadow-teal: 0 8px 16px -4px rgba(0, 143, 133, 0.25);
+  --rush-shadow-red: 0 8px 16px -4px rgba(192, 40, 46, 0.25);
+  --rush-shadow-amber: 0 8px 16px -4px rgba(245, 158, 11, 0.25);
+
+  /* Focus states for light mode */
+  --rush-focus-ring: 0 0 0 3px rgba(0, 143, 133, 0.3);
+  --rush-focus-ring-color: rgba(0, 143, 133, 0.5);
+
+  /* Update component tokens */
+  --background: var(--rush-bg);
+  --foreground: var(--rush-text-1);
+  --card: var(--rush-surface);
+  --card-foreground: var(--rush-text-2);
+  --popover: var(--rush-surface);
+  --popover-foreground: var(--rush-text-1);
+  --primary: var(--rush-teal);
+  --primary-foreground: var(--rush-text-inverse);
+  --secondary: var(--rush-bg3);
+  --secondary-foreground: var(--rush-text-1);
+  --muted: var(--rush-bg2);
+  --muted-foreground: var(--rush-text-3);
+  --accent: var(--rush-teal-light);
+  --accent-foreground: var(--rush-text-1);
+  --destructive: var(--rush-red);
+  --destructive-foreground: var(--rush-text-inverse);
+  --border: var(--rush-border);
+  --input: var(--rush-border);
+  --input-background: var(--rush-surface);
+  --switch-background: var(--rush-bg3);
+  --ring: var(--rush-teal);
+  --sidebar: var(--rush-bg2);
+  --sidebar-foreground: var(--rush-text-2);
+  --sidebar-primary: var(--rush-teal);
+  --sidebar-primary-foreground: var(--rush-text-inverse);
+  --sidebar-accent: var(--rush-bg3);
+  --sidebar-accent-foreground: var(--rush-text-1);
+  --sidebar-border: var(--rush-border);
+  --sidebar-ring: var(--rush-teal);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Rush specific colors */
+  --color-rush-teal: var(--rush-teal);
+  --color-rush-teal-light: var(--rush-teal-light);
+  --color-rush-teal-dark: var(--rush-teal-dark);
+  --color-rush-red: var(--rush-red);
+  --color-rush-amber: var(--rush-amber);
+  --color-rush-bg: var(--rush-bg);
+  --color-rush-bg2: var(--rush-bg2);
+  --color-rush-bg3: var(--rush-bg3);
+  --color-rush-surface: var(--rush-surface);
+  --color-rush-bg-elevated: var(--rush-bg-elevated);
+  --color-rush-border: var(--rush-border);
+  --color-rush-border-h: var(--rush-border-h);
+  --color-rush-text-1: var(--rush-text-1);
+  --color-rush-text-2: var(--rush-text-2);
+  --color-rush-text-3: var(--rush-text-3);
+  --color-rush-text-4: var(--rush-text-4);
+  --color-rush-road: var(--rush-road);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Smooth theme transitions */
+  *,
+  *::before,
+  *::after {
+    transition-property: background-color, border-color, color, fill, stroke;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 200ms;
+  }
+
+  /* Respect reduced motion preference */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Enhanced focus states for accessibility */
+  *:focus-visible {
+    outline: 2px solid var(--rush-focus-ring-color);
+    outline-offset: var(--rush-focus-ring-offset);
+    border-radius: var(--radius);
+  }
+
+  /* Remove default focus for mouse users */
+  *:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
+
+/* ===== UTILITY CLASSES ===== */
+@layer utilities {
+  .glass {
+    background: var(--rush-glass-bg);
+    border: 1px solid var(--rush-glass-border);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .shadow-teal {
+    box-shadow: var(--rush-shadow-teal);
+  }
+
+  .shadow-red {
+    box-shadow: var(--rush-shadow-red);
+  }
+
+  .shadow-amber {
+    box-shadow: var(--rush-shadow-amber);
+  }
+
+  .hover-lift {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--rush-shadow-lg);
+  }
+}

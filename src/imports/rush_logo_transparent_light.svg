@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+  xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+  xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd"
+  width="680" height="460" viewBox="0 0 680 460">
+  <sodipodi:namedview inkscape:document-units="px" units="px"/>
+  <!-- transparent background -->
+  <g id="layer-wordmark-ru" inkscape:label="Wordmark — ru" inkscape:groupmode="layer">
+    <text x="72" y="268" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="112" font-weight="100" letter-spacing="-3" fill="#0d1b2e">ru</text>
+  </g>
+  <g id="layer-wordmark-sh" inkscape:label="Wordmark — sh" inkscape:groupmode="layer">
+    <text x="340" y="268" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="112" font-weight="100" letter-spacing="-3" fill="#00b4a6">sh</text>
+  </g>
+  <g id="layer-road" inkscape:label="Road" inkscape:groupmode="layer">
+    <rect x="72" y="292" width="430" height="16" fill="#dce8e6" stroke="none"/>
+    <line x1="72" y1="292" x2="502" y2="292" stroke="#0d1b2e" stroke-width="1.5" opacity="0.5"/>
+    <line x1="72" y1="308" x2="502" y2="308" stroke="#0d1b2e" stroke-width="1.5" opacity="0.5"/>
+    <line x1="112" y1="300" x2="136" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="152" y1="300" x2="176" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="192" y1="300" x2="216" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="232" y1="300" x2="256" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="272" y1="300" x2="296" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="312" y1="300" x2="336" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="352" y1="300" x2="376" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="392" y1="300" x2="416" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+    <line x1="432" y1="300" x2="444" y2="300" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.25"/>
+  </g>
+  <g id="layer-origin-dot" inkscape:label="Origin Dot" inkscape:groupmode="layer">
+    <circle cx="112" cy="300" r="8"  fill="#00b4a6" stroke="none"/>
+    <circle cx="112" cy="300" r="14" fill="none" stroke="#00b4a6" stroke-width="1.2" opacity="0.35"/>
+  </g>
+  <g id="layer-smoke" inkscape:label="Smoke" inkscape:groupmode="layer">
+    <ellipse cx="197" cy="288" rx="9"  ry="6" fill="#777777" opacity="0.45"/>
+    <ellipse cx="180" cy="281" rx="11" ry="7" fill="#999999" opacity="0.25"/>
+  </g>
+  <g id="layer-ambulance" inkscape:label="Ambulance" inkscape:groupmode="layer" transform="rotate(-4,259,271)">
+    <rect x="224" y="196" width="38" height="8" rx="4" fill="#e63946" stroke="none"/>
+    <circle cx="235" cy="200" r="2.5" fill="#ff9999" opacity="0.9"/>
+    <circle cx="249" cy="200" r="2.5" fill="#ff9999" opacity="0.9"/>
+    <rect x="210" y="205" width="72" height="66" rx="4" fill="#00b4a6" stroke="none"/>
+    <rect x="210" y="232" width="68" height="5"  fill="#00d4c4" opacity="0.4" stroke="none"/>
+    <rect x="218" y="212" width="32" height="16" rx="2" fill="#050e12" opacity="0.45" stroke="none"/>
+    <rect x="250" y="238" width="5"  height="16" rx="1" fill="#ffffff" stroke="none"/>
+    <rect x="244" y="244" width="17" height="5"  rx="1" fill="#ffffff" stroke="none"/>
+    <rect x="278" y="198" width="28" height="73" rx="4" fill="#00d4c4" stroke="none"/>
+    <rect x="282" y="205" width="18" height="18" rx="2" fill="#050e12" opacity="0.6" stroke="none"/>
+    <rect x="208" y="265" width="8"  height="4"  rx="1" fill="#0a2020" stroke="none"/>
+    <circle cx="232" cy="271" r="10" fill="#030c10" stroke="none"/>
+    <circle cx="232" cy="271" r="5"  fill="#00b4a6" stroke="none"/>
+    <circle cx="290" cy="271" r="10" fill="#030c10" stroke="none"/>
+    <circle cx="290" cy="271" r="5"  fill="#00b4a6" stroke="none"/>
+    <line x1="308" y1="211" x2="332" y2="210" stroke="#0d1b2e" stroke-width="2"   stroke-linecap="round" opacity="0.7"/>
+    <line x1="308" y1="221" x2="330" y2="220" stroke="#0d1b2e" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+    <line x1="308" y1="231" x2="328" y2="230" stroke="#0d1b2e" stroke-width="1"   stroke-linecap="round" opacity="0.2"/>
+  </g>
+  <g id="layer-hospital" inkscape:label="Hospital Icon" inkscape:groupmode="layer">
+    <rect x="444" y="284" width="40" height="32" rx="8" fill="#e63946" stroke="none"/>
+    <rect x="451" y="289" width="4"  height="22" rx="1" fill="#ffffff" stroke="none"/>
+    <rect x="471" y="289" width="4"  height="22" rx="1" fill="#ffffff" stroke="none"/>
+    <rect x="451" y="298" width="24" height="4"  rx="1" fill="#ffffff" stroke="none"/>
+    <polygon points="464,320 459,316 469,316" fill="#e63946"/>
+  </g>
+  <g id="layer-tagline" inkscape:label="Tagline" inkscape:groupmode="layer">
+    <line x1="72" y1="368" x2="608" y2="368" stroke="#b0ccc8" stroke-width="1"/>
+    <text x="340" y="392" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10" font-weight="400" letter-spacing="4" fill="#007a70">reach your safe hospital</text>
+    <text x="340" y="414" text-anchor="middle" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="8"  font-weight="400" letter-spacing="3" fill="#4a8a84">emergency · navigation · paramedic support</text>
+  </g>
+</svg>
